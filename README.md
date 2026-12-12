@@ -483,7 +483,7 @@ qwen3.8-27b-llamacpp-deploy/              # 仓库根
 ### 安装为 Claude Code 插件
 
 ```bash
-/plugin marketplace add <你的 GitHub 仓库地址>
+/plugin marketplace add https://github.com/fucha1122/qwen3.8-27b-llamacpp-deploy
 /plugin install qwen38-llamacpp-deploy@qwen3.8-27b-llamacpp-deploy
 ```
 
