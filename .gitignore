@@ -1,0 +1,42 @@
+# ===== 凭据（绝对不能入库）=====
+.env
+*.env
+!.env.example
+*.pem
+*.key
+id_rsa*
+
+# ===== 模型权重（体积大，不入库）=====
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+models/
+
+# ===== 日志（但保留 artifacts 下的实测证据）=====
+*.log
+!artifacts/*.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ===== 临时产物 =====
+*.tmp
+*.part
+.tmp/
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,17 @@
+# 统一换行符为 LF
+# 背景：这些脚本要在 Linux 上执行，CRLF 会导致 bash 报错
+# （实测症状：脚本执行后退出码 2、零输出）
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.csv   text eol=lf
+*.log   text eol=lf
+
+# 二进制文件不做转换
+*.png   binary
+*.jpg   binary
+*.gguf  binary
+*.safetensors binary

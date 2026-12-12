@@ -1,0 +1,30 @@
+{
+  "name": "qwen3.8-27b-llamacpp-deploy",
+  "owner": {
+    "name": "qwen3.8-27b-llamacpp-deploy contributors"
+  },
+  "metadata": {
+    "description": "Qwen3.8-27B 在单张 24GB GPU 上用 llama.cpp 私有化部署的完整技能包，含实测性能数据与五个必踩坑的解法",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "qwen38-llamacpp-deploy",
+      "source": "./",
+      "description": "Qwen3.8-27B GPU 部署：glibc 不足时的源码编译、MTP 投机解码 1.63x 加速、64K 上下文显存实测、SSH 隧道对外调用",
+      "version": "1.0.0",
+      "author": {
+        "name": "qwen3.8-27b-llamacpp-deploy contributors"
+      },
+      "keywords": [
+        "qwen3.8",
+        "llama.cpp",
+        "gguf",
+        "gpu-deployment",
+        "mtp",
+        "speculative-decoding",
+        "openai-compatible"
+      ]
+    }
+  ]
+}
